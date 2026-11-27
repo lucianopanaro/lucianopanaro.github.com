@@ -81,20 +81,13 @@ hr.separator {
   margin-bottom: -5px;
 }
 
-.post div.tags, .post div.comments {
+.post div.tags {
   margin-top: 5px;
   margin-bottom: 15px;
-}
-
-.post div.tags {
   float: left;
 }
 
-.post div.comments {
-  float: right;
-}
-
-.post div.tags a, .post div.comments a {
+.post div.tags a {
   -moz-border-radius: 3px;
   border-radius: 3px;
   font-family: Arial;
@@ -103,7 +96,7 @@ hr.separator {
   padding: 3px 6px;
 }
 
-.post div.tags a:hover, .post div.comments a:hover {
+.post div.tags a:hover {
   background: #64B6B1;
   color: #fff;
 }
@@ -112,11 +105,6 @@ hr.separator {
   background: #333;
   color: #ccc;
   text-decoration: none;
-}
-
-.post div.comments a {
-  background: #ccc;
-  color: #333;
 }
 
 .post p, .post ul, .post .highlight, .post h2, .post h3, .post h4 {
@@ -182,13 +170,6 @@ pre.prettyprint {
 #footer_tags ul li {
   float: left;
   margin: 2px;
-}
-
-/* disqus */
-
-#disqus_thread {
-  border-top: 1px dotted #999;
-  margin-bottom: 30px;
 }
 
 /* adaptive design */
